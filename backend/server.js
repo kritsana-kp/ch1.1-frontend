@@ -21,7 +21,7 @@ app.get('/api/demo', async (_req, res, next) => {
       },
       docker: {
         title: 'Advanced Docker',
-        detail: 'ใช้ healthcheck, network และ volume เพื่อรันหลายบริการด้วย Compose: รหัส 6704101304',
+        detail: 'ใช้ healthcheck, network และ volume เพื่อรันหลายบริการด้วย Compose: 6704101304',
       },
     })
   } catch (error) {
@@ -29,7 +29,7 @@ app.get('/api/demo', async (_req, res, next) => {
   }
 })
 
-app.use((error, _req, res, _next) => {
+app.use((error, req, res, _next) => {
   console.error(error)
   res.status(500).json({ error: 'Internal server error' })
 })
